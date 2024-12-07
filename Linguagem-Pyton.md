@@ -4,7 +4,7 @@ Bem... há varias formas de utilizarmos na prática o python. Aqui, utilizei o I
 
 IDLE oferece uma interface gráfica simples que facilita a interação com o interpretador Python. Ele inclui recursos como um editor de texto com realce de sintaxe, suporte para execução interativa de código, histórico de comandos, visualização de resultados, depuração passo a passo, a capacidade de abrir múltiplos editores de código, autocompletar, exibição da árvore de análise sintática e suporte a extensões de terceiros. Uma das principais características do IDLE é a capacidade de executar código Python interativamente, o que significa que você pode digitar instruções e ver os resultados imediatamente.
 
-## Pycharm
+# ## Pycharm
 O PyCharm é um ambiente de desenvolvimento integrado (IDE) altamente popular e amplamente utilizado para programação em Python. Ele é desenvolvido pela JetBrains e oferece uma série de recursos e ferramentas que visam facilitar o processo de desenvolvimento de software em Python.
 
 Resumão Sobre Variáveis e Atribuição de Valores
