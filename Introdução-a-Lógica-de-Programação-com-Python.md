@@ -14,9 +14,9 @@ Digite: python --version
 
 O retorno esperado para (caso) você tiver o python instalado, seria o nome a versão: python3.11.2 
 
-Caso contrário, vamos ver agora um passo a passo da instalação (depois irei adicionar uma imagens e deixar mais claro no que for possível)
+Caso contrário, vamos ver agora um passo a passo da instalação (depois irei adicionar uma imagens e deixar mais claro no que for possível):
 
-    Acesse o site oficial do Python (https://www.python.org/) e procure a seção de downloads.
+Acesse o site oficial do Python (https://www.python.org/) e procure a seção de downloads.
     Na página de downloads, escolha a versão mais recente estável (por exemplo, Python 3.9.6). Não esqueça que deve corresponder ao seu sistema operacional(x64, x86). Se você estiver em um ambiente Windows, é só baixar o instalador executável para ele.
     Clique no link de download para iniciar o download do instalador.
     Depois de concluído o download, execute o instalador.
